@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">PrésenceManager</string>
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="validate_attendance">Valider l’appel</string>
+    <string name="groups">Groupes</string>
+    <string name="attendance_progress">Taux de présence</string>
+    <string name="increase_progress">+10 %%</string>
+    <string name="decrease_progress">−10 %%</string>
+    <string name="feature_in_development">Fonctionnalité en cours de développement</string>
+    <string name="feature_groups">Groupes</string>
+    <string name="feature_call">Faire l\'appel</string>
+    <string name="feature_history">Historique</string>
+    <string name="feature_statistics">Statistiques</string>
+    <string name="back_to_home">Retour à l’accueil</string>
+    <string name="students_list_title">Liste des stagiaires</string>
+    <string name="status_absent">Absent</string>
+    <string name="status_present">Présent</string>
+    <string name="student_name_format">Stagiaire %1$d</string>
+    <string name="attendance_summary_format">Présents : %1$d • Absents : %2$d • Non marqués : %3$d</string>
+    <string name="attendance_empty">Aucun stagiaire dans ce groupe</string>
+    <string name="attendance_confirm_title">Confirmer la validation</string>
+    <string name="attendance_incomplete_message">%1$d stagiaire(s) non marqué(s).\nPrésents : %2$d\nAbsents : %3$d\nVoulez-vous valider quand même ?</string>
+    <string name="attendance_validated_format">Appel validé : %1$d présent(s), %2$d absent(s)</string>
+    <string name="attendance_validated_with_unmarked_format">Appel validé : %1$d présent(s), %2$d absent(s), %3$d non marqué(s)</string>
+    <string name="action_validate">Valider</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_mark_all_present">Tout présent</string>
+    <string name="attendance_status_description">Statut de présence pour %1$s</string>
+</resources>

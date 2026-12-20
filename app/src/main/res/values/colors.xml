@@ -1,0 +1,14 @@
+<resources>
+    <color name="navy">#1E3A5F</color>
+    <color name="red">#CB1111</color>
+    <color name="white">#FFFFFF</color>
+    <color name="screen_bg">#F5F7FB</color>
+
+    <color name="surface_screen">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#1E3A5F</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="divider">#D9E2EC</color>
+    <color name="status_present">#15803D</color>
+    <color name="status_absent">#CB1111</color>
+</resources>

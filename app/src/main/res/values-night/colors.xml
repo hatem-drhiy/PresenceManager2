@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_screen">#0F172A</color>
+    <color name="surface_card">#1E293B</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="divider">#334155</color>
+    <color name="status_present">#22C55E</color>
+    <color name="status_absent">#EF4444</color>
+</resources>

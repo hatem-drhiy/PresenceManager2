@@ -1,0 +1,7 @@
+<resources>
+    <style name="TitleStyle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/navy</item>
+    </style>
+</resources>
